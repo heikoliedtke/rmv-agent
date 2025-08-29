@@ -1,0 +1,26 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+*.pyc
+*.pyo
+*.pyd
+*.so
+build/
+dist/
+wheels/
+*.egg-info
+*.egg
+*.whl
+
+# Virtual environments
+.venv
+env/
+venv/
+
+# Other
+*.log
+.coverage
+.pytest_cache
+htmlcov/
+instance/
+.env
